@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d1b">
+<meta name="description" content="Dizora, Android için kişiselleştirilebilir bir ana ekran. Akıllı klasörler, sayfaya özel duvar kâğıtları, D Player ve saat tasarımları.">
+<title>Dizora · Android ana ekranı</title>
+<link rel="icon" href="dizora.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="demo.js" defer></script>
+<script src="gallery.js" defer></script>
+</head>
+<body>
+<header class="nav wrap"><a class="brand" href="#baslangic"><img src="dizora.svg" alt="" width="38" height="38"> DIZORA</a><nav aria-label="Sayfa menüsü"><a href="#ozellikler">Özellikler</a><a href="#galeri">Galeri</a><a href="#rehber">Kullanım</a></nav></header>
+<main id="baslangic">
+<section class="hero wrap" aria-labelledby="title">
+<div class="copy"><p class="eyebrow"><span></span> ANDROID ANA EKRANI</p><h1 id="title">Ana ekran.<br><em>Senin imzan.</em></h1>
+<p>Uygulamalarını klasörlere ayır, her sayfaya ayrı bir hava ver. Müzik, saat ve pil göstergesi de ana ekranının bir parçası olsun.</p>
+<div class="actions"><a class="button" href="#ozellikler">Dizora’yı keşfet</a><a class="secondary" href="#rehber">Nasıl kullanılır?</a></div></div>
+<div class="stage" aria-label="Dizora ana ekranı temsili gösterimi">
+<div class="phone"><div class="status"><span>21:16</span><span>●●●</span></div><div class="toolbar" aria-hidden="true"><span>ⓘ</span><span>◇</span><span>☼</span><span>◷</span><span>⚙</span></div>
+<div class="widgets"><div class="clock" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#141321" stroke="#a19db5" stroke-width="2"/><circle cx="50" cy="50" r="40" fill="none" stroke="#ada8bd" stroke-dasharray="1 4.24" stroke-width="3"/><path d="M50 50 74 31 M50 50 37 30" stroke="#fcf5e8" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="50" r="3" fill="#c8b3ff"/></svg></div>
+<div class="battery" id="battery" data-style="metal"><strong id="battery-value">86%</strong><div class="rail"><span id="battery-fill"></span></div></div></div>
+<div class="player"><div class="player-top"><span>D PLAYER</span><span>♪</span></div><div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="transport" aria-hidden="true">◀ &nbsp; Ⅱ &nbsp; ▶</div></div>
+<div class="dock" aria-hidden="true"><span>✦</span><span>▦</span><span>◎</span><span>♪</span></div></div>
+<div class="demo"><label for="charge">Pil göstergesi demosu <output id="demo-output" for="charge">86%</output></label><input id="charge" type="range" min="0" max="100" value="86"><div role="group" aria-label="Gösterge tasarımı"><button type="button" data-palette="metal" aria-pressed="true">Metal</button><button type="button" data-palette="pattern" aria-pressed="false">Desenli</button></div></div>
+</div>
+</section>
+<section class="features wrap" id="ozellikler"><p class="eyebrow">ANA EKRANINDA NELER VAR?</p><h2>Yerini sen belirle.</h2>
+<div class="grid"><article><span class="ico" aria-hidden="true">▦</span><h3>Akıllı ve özel klasörler</h3><p>Oyunları, sosyal uygulamaları ve günlük araçları bir arada tut. Kendi klasörlerini de oluştur.</p></article><article><span class="ico" aria-hidden="true">◈</span><h3>Her sayfaya ayrı görünüm</h3><p>Temanı seç, sayfaları farklı duvar kâğıtlarıyla birbirinden ayır.</p></article><article><span class="ico" aria-hidden="true">♫</span><h3>D Player</h3><p>Cihazındaki müzikleri ana ekranından yönet. Parçaları çalma listesinde gör.</p></article><article><span class="ico" aria-hidden="true">◷</span><h3>Saat ve pil tasarımları</h3><p>Analog veya dijital bir saat seç. Pil göstergeni Metal ve Desenli serilerle kişiselleştir. Metal Seri, Pro’ya özel.</p></article></div>
+</section>
+<section class="gallery wrap" id="galeri"><p class="eyebrow">DIZORA GALERİSİ</p><h2>Yakından bak.</h2>
+<p class="gallery-intro">Dizora için hazırlanan tanıtım görselleri ve tasarım konseptleri. Herhangi bir görsele dokunarak büyüt.</p>
+<div class="gallery-grid">
+<a class="gallery-tile" href="galeri/dizora-android.webp" data-caption="Dizora Android"><img src="galeri/dizora-android-kucuk.webp" alt="Dizora ana ekranını gösteren dikey tanıtım afişi" width="480" height="270" loading="lazy" decoding="async"><span>Dizora Android</span></a>
+<a class="gallery-tile" href="galeri/katlanabilir-ekran.webp" data-caption="Katlanabilir ekran"><img src="galeri/katlanabilir-ekran-kucuk.webp" alt="Dizora arayüzü ve widget’ları katlanabilir ekran konseptinde" width="480" height="270" loading="lazy" decoding="async"><span>Katlanabilir ekran</span></a>
+<a class="gallery-tile" href="galeri/ana-ekran-klasorler.webp" data-caption="Ana ekran ve klasörler"><img src="galeri/ana-ekran-klasorler-kucuk.webp" alt="Dizora’nın geniş ekranda akıllı ve özel klasör görünümü" width="480" height="270" loading="lazy" decoding="async"><span>Ana ekran ve klasörler</span></a>
+<a class="gallery-tile" href="galeri/retro-d-player.webp" data-caption="Retro D Player"><img src="galeri/retro-d-player-kucuk.webp" alt="Siyah ve yeşil temalı D Player konsepti" width="480" height="270" loading="lazy" decoding="async"><span>Retro D Player</span></a>
+<a class="gallery-tile" href="galeri/push-menu-dock.webp" data-caption="Push Menü ve dock"><img src="galeri/push-menu-dock-kucuk.webp" alt="Mor temada Push Menü ve alt dock tasarımları" width="480" height="270" loading="lazy" decoding="async"><span>Push Menü ve dock</span></a>
+<a class="gallery-tile" href="galeri/saat-tasarimlari.webp" data-caption="Saat tasarımları"><img src="galeri/saat-tasarimlari-kucuk.webp" alt="Analog ve dijital saat seçeneklerini tanıtan görsel" width="480" height="270" loading="lazy" decoding="async"><span>Saat tasarımları</span></a>
+<a class="gallery-tile" href="galeri/mp3-kesme.webp" data-caption="MP3 kesme aracı"><img src="galeri/mp3-kesme-kucuk.webp" alt="Bir ses dalga biçimi üstünde MP3 düzenleme konsepti" width="480" height="270" loading="lazy" decoding="async"><span>MP3 kesme aracı</span></a>
+<a class="gallery-tile" href="galeri/dizora-deneyimi.webp" data-caption="Dizora deneyimi"><img src="galeri/dizora-deneyimi-kucuk.webp" alt="Dizora arayüzünden farklı görünümleri birleştiren mavi mor tanıtım afişi" width="480" height="270" loading="lazy" decoding="async"><span>Dizora deneyimi</span></a>
+<a class="gallery-tile" href="galeri/ozelliklere-bakis.webp" data-caption="Özelliklere bakış"><img src="galeri/ozelliklere-bakis-kucuk.webp" alt="Farklı Dizora bölümlerini gösteren sekiz panelli kolaj" width="480" height="270" loading="lazy" decoding="async"><span>Özelliklere bakış</span></a>
+<a class="gallery-tile" href="galeri/arayuz-kolaji.webp" data-caption="Arayüz kolajı"><img src="galeri/arayuz-kolaji-kucuk.webp" alt="Dizora için hazırlanan altı panelli arayüz kolajı" width="480" height="270" loading="lazy" decoding="async"><span>Arayüz kolajı</span></a>
+</div>
+<h3 class="gallery-subhead" id="galeri-detay">Özelliklere yakından bak</h3>
+<div class="gallery-grid gallery-detail" aria-labelledby="galeri-detay">
+<a class="gallery-tile" href="galeri/telefonun-senin-dunyan.webp" data-caption="Telefonun, senin dünyan"><img src="galeri/telefonun-senin-dunyan-kucuk.webp" alt="Dizora tanıtım afişinde ana ekran, müzik, temalar ve galeri" width="480" height="270" loading="lazy" decoding="async"><span>Telefonun, senin dünyan</span></a>
+<a class="gallery-tile" href="galeri/akilli-klasorler-detay.webp" data-caption="Akıllı klasörler ve ana ekran"><img src="galeri/akilli-klasorler-detay-kucuk.webp" alt="Dizora’nın akıllı klasörleri ve ana ekranı için tanıtım paneli" width="480" height="270" loading="lazy" decoding="async"><span>Akıllı klasörler ve ana ekran</span></a>
+<a class="gallery-tile" href="galeri/tema-secici.webp" data-caption="Tema seçici"><img src="galeri/tema-secici-kucuk.webp" alt="Dizora tema seçicisini gösteren geniş tanıtım paneli" width="480" height="270" loading="lazy" decoding="async"><span>Tema seçici</span></a>
+<a class="gallery-tile" href="galeri/tema-secici-yakin.webp" data-caption="Tema seçici: yakın görünüm"><img src="galeri/tema-secici-yakin-kucuk.webp" alt="Tema seçicinin yakın kadrajlı alternatif görseli" width="480" height="270" loading="lazy" decoding="async"><span>Tema seçici: yakın görünüm</span></a>
+<a class="gallery-tile" href="galeri/gelismis-ayarlar.webp" data-caption="Gelişmiş ayarlar"><img src="galeri/gelismis-ayarlar-kucuk.webp" alt="Dizora gelişmiş ayarlarına ait tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>Gelişmiş ayarlar</span></a>
+<a class="gallery-tile" href="galeri/saat-galerisi.webp" data-caption="Saat galerisi"><img src="galeri/saat-galerisi-kucuk.webp" alt="Dizora’nın saat galerisi için tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>Saat galerisi</span></a>
+<a class="gallery-tile" href="galeri/ozel-dock.webp" data-caption="Özelleştirilebilir dock"><img src="galeri/ozel-dock-kucuk.webp" alt="Dizora alt kısayol çubuğuna ait tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>Özelleştirilebilir dock</span></a>
+<a class="gallery-tile" href="galeri/retro-d-player-detay.webp" data-caption="Retro D Player: detay"><img src="galeri/retro-d-player-detay-kucuk.webp" alt="Dizora müzik oynatıcısının temsili görünümü" width="480" height="270" loading="lazy" decoding="async"><span>Retro D Player: detay</span></a>
+<a class="gallery-tile" href="galeri/mp3-kesme-detay.webp" data-caption="MP3 kesme: detay"><img src="galeri/mp3-kesme-detay-kucuk.webp" alt="Ses düzenleme arayüzünün tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>MP3 kesme: detay</span></a>
+<a class="gallery-tile" href="galeri/push-menu-detay.webp" data-caption="Push Menü: detay"><img src="galeri/push-menu-detay-kucuk.webp" alt="Push Menü’yü tanıtan dikey görsel" width="480" height="270" loading="lazy" decoding="async"><span>Push Menü: detay</span></a>
+</div>
+<h3 class="gallery-subhead" id="galeri-yatay">Yatay tanıtım görselleri</h3>
+<div class="gallery-grid gallery-detail" aria-labelledby="galeri-yatay">
+<a class="gallery-tile" href="galeri/akilli-klasorler-yatay.webp" data-caption="Akıllı klasörler: yatay"><img src="galeri/akilli-klasorler-yatay-kucuk.webp" alt="Akıllı klasörler için geniş tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>Akıllı klasörler: yatay</span></a>
+<a class="gallery-tile" href="galeri/gelismis-ayarlar-yatay.webp" data-caption="Gelişmiş ayarlar: yatay"><img src="galeri/gelismis-ayarlar-yatay-kucuk.webp" alt="Gelişmiş ayarlar başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Gelişmiş ayarlar: yatay</span></a>
+<a class="gallery-tile" href="galeri/push-menu-yatay.webp" data-caption="Push Menü: yatay"><img src="galeri/push-menu-yatay-kucuk.webp" alt="Push Menü başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Push Menü: yatay</span></a>
+<a class="gallery-tile" href="galeri/d-player-yatay.webp" data-caption="Retro D Player: yatay"><img src="galeri/d-player-yatay-kucuk.webp" alt="Retro D Player başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Retro D Player: yatay</span></a>
+<a class="gallery-tile" href="galeri/mp3-kesme-yatay.webp" data-caption="MP3 kesme: yatay"><img src="galeri/mp3-kesme-yatay-kucuk.webp" alt="MP3 kesme başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>MP3 kesme: yatay</span></a>
+<a class="gallery-tile" href="galeri/saat-galerisi-yatay.webp" data-caption="Saat galerisi: yatay"><img src="galeri/saat-galerisi-yatay-kucuk.webp" alt="Saat galerisi başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Saat galerisi: yatay</span></a>
+<a class="gallery-tile" href="galeri/ozel-dock-yatay.webp" data-caption="Özelleştirilebilir dock: yatay"><img src="galeri/ozel-dock-yatay-kucuk.webp" alt="Özelleştirilebilir dock başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Özelleştirilebilir dock: yatay</span></a>
+</div>
+<dialog id="gallery-viewer" aria-label="Dizora galeri görüntüleyici">
+<div class="gallery-bar"><p id="gallery-caption" aria-live="polite"></p><button id="gallery-close" type="button">Kapat</button></div>
+<img id="gallery-full" alt="">
+<div class="gallery-controls"><button id="gallery-prev" type="button">Önceki</button><button id="gallery-next" type="button">Sonraki</button></div>
+</dialog>
+</section>
+<section class="guide wrap" id="rehber"><p class="eyebrow">KISA KULLANIM REHBERİ</p><h2>İlk kurulum</h2>
+<details open><summary>Dizora’yı ana ekran olarak ayarla</summary><p>Dizora’yı aç. Android ana ekran uygulaması seçmeni isterse Dizora’yı seç. Daha sonra dönmek istersen Android ayarlarından varsayılan ana ekran uygulamasını değiştirebilirsin. Menü adı telefona göre değişebilir.</p></details>
+<details><summary>Bir sayfanın arka planını değiştir</summary><p>Görseli değiştireceğin sayfaya geç. Alttaki arka plan seçeneğinden galerideki bir görseli seç. Bu işlem diğer sayfaların görselini değiştirmez.</p></details>
+<details><summary>Pil göstergesini değiştir</summary><p>Dizora’nın Ayarlar menüsünde Pil Göstergesi’ne gir. Bir tasarıma dokunup önizle ve kaydet. Metal Seri’yi önizleyebilirsin; uygulamak için Pro gerekir.</p></details>
+<details><summary>D Player’a müziklerini göster</summary><p>D Player’da MP3 listesine dokun. Android, cihazdaki müzik dosyalarına erişim isterse izin ver. Ardından listeden bir parça seç.</p></details>
+</section>
+</main>
+<footer class="wrap foot"><a class="brand" href="#baslangic"><img src="dizora.svg" alt="" width="30" height="30"> DIZORA</a><span>Android için kişiselleştirilebilir ana ekran</span></footer>
+</body>
+</html>
