@@ -9,7 +9,11 @@
 <link rel="icon" href="dizora.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script src="demo.js" defer></script>
-<script src="gallery.js" defer></script>
+<style>
+.gallery-screen-thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#120e1d}
+#gallery-detail-image{display:block;width:100%;height:min(65dvh,670px);margin-top:12px;background:#0c0912;touch-action:pan-y pinch-zoom}
+#gallery-full[hidden],#gallery-detail-image[hidden]{display:none!important}
+</style>
 </head>
 <body>
 <header class="nav wrap"><a class="brand" href="#baslangic"><img src="dizora.svg" alt="" width="38" height="38"> DIZORA</a><nav aria-label="Sayfa menüsü"><a href="#ozellikler">Özellikler</a><a href="#galeri">Galeri</a><a href="#rehber">Kullanım</a></nav></header>
@@ -44,32 +48,35 @@
 <a class="gallery-tile" href="galeri/ozelliklere-bakis.webp" data-caption="Özelliklere bakış"><img src="galeri/ozelliklere-bakis-kucuk.webp" alt="Farklı Dizora bölümlerini gösteren sekiz panelli kolaj" width="480" height="270" loading="lazy" decoding="async"><span>Özelliklere bakış</span></a>
 <a class="gallery-tile" href="galeri/arayuz-kolaji.webp" data-caption="Arayüz kolajı"><img src="galeri/arayuz-kolaji-kucuk.webp" alt="Dizora için hazırlanan altı panelli arayüz kolajı" width="480" height="270" loading="lazy" decoding="async"><span>Arayüz kolajı</span></a>
 </div>
-<h3 class="gallery-subhead" id="galeri-detay">Özelliklere yakından bak</h3>
+<h3 class="gallery-subhead" id="galeri-detay">Uygulamanın içinden</h3>
 <div class="gallery-grid gallery-detail" aria-labelledby="galeri-detay">
 <a class="gallery-tile" href="galeri/telefonun-senin-dunyan.webp" data-caption="Telefonun, senin dünyan"><img src="galeri/telefonun-senin-dunyan-kucuk.webp" alt="Dizora tanıtım afişinde ana ekran, müzik, temalar ve galeri" width="480" height="270" loading="lazy" decoding="async"><span>Telefonun, senin dünyan</span></a>
-<a class="gallery-tile" href="galeri/akilli-klasorler-detay.webp" data-caption="Akıllı klasörler ve ana ekran"><img src="galeri/akilli-klasorler-detay-kucuk.webp" alt="Dizora’nın akıllı klasörleri ve ana ekranı için tanıtım paneli" width="480" height="270" loading="lazy" decoding="async"><span>Akıllı klasörler ve ana ekran</span></a>
-<a class="gallery-tile" href="galeri/tema-secici.webp" data-caption="Tema seçici"><img src="galeri/tema-secici-kucuk.webp" alt="Dizora tema seçicisini gösteren geniş tanıtım paneli" width="480" height="270" loading="lazy" decoding="async"><span>Tema seçici</span></a>
-<a class="gallery-tile" href="galeri/tema-secici-yakin.webp" data-caption="Tema seçici: yakın görünüm"><img src="galeri/tema-secici-yakin-kucuk.webp" alt="Tema seçicinin yakın kadrajlı alternatif görseli" width="480" height="270" loading="lazy" decoding="async"><span>Tema seçici: yakın görünüm</span></a>
-<a class="gallery-tile" href="galeri/gelismis-ayarlar.webp" data-caption="Gelişmiş ayarlar"><img src="galeri/gelismis-ayarlar-kucuk.webp" alt="Dizora gelişmiş ayarlarına ait tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>Gelişmiş ayarlar</span></a>
-<a class="gallery-tile" href="galeri/saat-galerisi.webp" data-caption="Saat galerisi"><img src="galeri/saat-galerisi-kucuk.webp" alt="Dizora’nın saat galerisi için tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>Saat galerisi</span></a>
-<a class="gallery-tile" href="galeri/ozel-dock.webp" data-caption="Özelleştirilebilir dock"><img src="galeri/ozel-dock-kucuk.webp" alt="Dizora alt kısayol çubuğuna ait tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>Özelleştirilebilir dock</span></a>
-<a class="gallery-tile" href="galeri/retro-d-player-detay.webp" data-caption="Retro D Player: detay"><img src="galeri/retro-d-player-detay-kucuk.webp" alt="Dizora müzik oynatıcısının temsili görünümü" width="480" height="270" loading="lazy" decoding="async"><span>Retro D Player: detay</span></a>
-<a class="gallery-tile" href="galeri/mp3-kesme-detay.webp" data-caption="MP3 kesme: detay"><img src="galeri/mp3-kesme-detay-kucuk.webp" alt="Ses düzenleme arayüzünün tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>MP3 kesme: detay</span></a>
-<a class="gallery-tile" href="galeri/push-menu-detay.webp" data-caption="Push Menü: detay"><img src="galeri/push-menu-detay-kucuk.webp" alt="Push Menü’yü tanıtan dikey görsel" width="480" height="270" loading="lazy" decoding="async"><span>Push Menü: detay</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/akilli-klasorler-detay.webp" data-caption="Akıllı klasörler" data-alt="Mor ana ekranda uygulama klasörleri, saat ve alt dock" data-crop="1047 506 296 624" data-size="1600 1600"><svg class="gallery-screen-thumb" role="img" aria-label="Mor ana ekranda uygulama klasörleri, saat ve alt dock" viewBox="1047 506 296 624"><svg x="1047" y="506" width="296" height="624" viewBox="1047 506 296 624" overflow="hidden"><image width="1600" height="1600" href="galeri/akilli-klasorler-detay-kucuk.webp"/></svg></svg><span>Akıllı klasörler</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/tema-secici.webp" data-caption="MP3 kesme" data-alt="Ses dalgası ve başlangıç ile bitiş noktaları bulunan MP3 kesme penceresi" data-crop="1263 360 360 765" data-size="1920 1440"><svg class="gallery-screen-thumb" role="img" aria-label="Ses dalgası ve başlangıç ile bitiş noktaları bulunan MP3 kesme penceresi" viewBox="1263 360 360 765"><svg x="1263" y="360" width="360" height="765" viewBox="1263 360 360 765" overflow="hidden"><image width="1920" height="1440" href="galeri/tema-secici-kucuk.webp"/></svg></svg><span>MP3 kesme</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/tema-secici-yakin.webp" data-caption="MP3 kesme · yakın görünüm" data-alt="Ses dalgası ve seçili kesme aralığı" data-crop="1279 160 381 807" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Ses dalgası ve seçili kesme aralığı" viewBox="1279 160 381 807"><svg x="1279" y="160" width="381" height="807" viewBox="1279 160 381 807" overflow="hidden"><image width="1920" height="1080" href="galeri/tema-secici-yakin-kucuk.webp"/></svg></svg><span>MP3 kesme · yakın görünüm</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/gelismis-ayarlar.webp" data-caption="Kişisel ana ekran" data-alt="Mor temalı ana ekranda analog saat, araçlar ve dock" data-crop="1263 360 360 765" data-size="1920 1440"><svg class="gallery-screen-thumb" role="img" aria-label="Mor temalı ana ekranda analog saat, araçlar ve dock" viewBox="1263 360 360 765"><svg x="1263" y="360" width="360" height="765" viewBox="1263 360 360 765" overflow="hidden"><image width="1920" height="1440" href="galeri/gelismis-ayarlar-kucuk.webp"/></svg></svg><span>Kişisel ana ekran</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/saat-galerisi.webp" data-caption="Pil göstergesi seçici" data-alt="Yüzde 43 seviyesinde farklı pil stillerini gösteren seçim ekranı" data-crop="1257 187 355 750" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Yüzde 43 seviyesinde farklı pil stillerini gösteren seçim ekranı" viewBox="1257 187 355 750"><svg x="1257" y="187" width="355" height="750" viewBox="1257 187 355 750" overflow="hidden"><image width="1920" height="1080" href="galeri/saat-galerisi-kucuk.webp"/></svg></svg><span>Pil göstergesi seçici</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/ozel-dock.webp" data-caption="Tema seçici" data-alt="Ana ekran üzerinde üç tema renk kartının yer aldığı pencere" data-crop="1047 506 296 624" data-size="1600 1600"><svg class="gallery-screen-thumb" role="img" aria-label="Ana ekran üzerinde üç tema renk kartının yer aldığı pencere" viewBox="1047 506 296 624"><svg x="1047" y="506" width="296" height="624" viewBox="1047 506 296 624" overflow="hidden"><image width="1600" height="1600" href="galeri/ozel-dock-kucuk.webp"/></svg></svg><span>Tema seçici</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/retro-d-player-detay.webp" data-caption="Saat galerisi" data-alt="Analog ve dijital saatleri gösteren Dizora saat galerisi" data-crop="1263 360 360 765" data-size="1920 1440"><svg class="gallery-screen-thumb" role="img" aria-label="Analog ve dijital saatleri gösteren Dizora saat galerisi" viewBox="1263 360 360 765"><svg x="1263" y="360" width="360" height="765" viewBox="1263 360 360 765" overflow="hidden"><image width="1920" height="1440" href="galeri/retro-d-player-detay-kucuk.webp"/></svg></svg><span>Saat galerisi</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/mp3-kesme-detay.webp" data-caption="Gelişmiş ayarlar" data-alt="Gizli uygulamalar, kilitli klasörler ve diğer ayarları gösteren menü" data-crop="1257 187 355 750" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Gizli uygulamalar, kilitli klasörler ve diğer ayarları gösteren menü" viewBox="1257 187 355 750"><svg x="1257" y="187" width="355" height="750" viewBox="1257 187 355 750" overflow="hidden"><image width="1920" height="1080" href="galeri/mp3-kesme-detay-kucuk.webp"/></svg></svg><span>Gelişmiş ayarlar</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/push-menu-detay.webp" data-caption="Retro D Player" data-alt="Ana ekranda yeşil oynatıcı paneli ve çalma listesi" data-crop="785 739 222 468" data-size="1200 1920"><svg class="gallery-screen-thumb" role="img" aria-label="Ana ekranda yeşil oynatıcı paneli ve çalma listesi" viewBox="785 739 222 468"><svg x="785" y="739" width="222" height="468" viewBox="785 739 222 468" overflow="hidden"><image width="1200" height="1920" href="galeri/push-menu-detay-kucuk.webp"/></svg></svg><span>Retro D Player</span></a>
 </div>
-<h3 class="gallery-subhead" id="galeri-yatay">Yatay tanıtım görselleri</h3>
+<h3 class="gallery-subhead" id="galeri-yatay">Alternatif ekran görünümleri</h3>
 <div class="gallery-grid gallery-detail" aria-labelledby="galeri-yatay">
-<a class="gallery-tile" href="galeri/akilli-klasorler-yatay.webp" data-caption="Akıllı klasörler: yatay"><img src="galeri/akilli-klasorler-yatay-kucuk.webp" alt="Akıllı klasörler için geniş tanıtım görseli" width="480" height="270" loading="lazy" decoding="async"><span>Akıllı klasörler: yatay</span></a>
-<a class="gallery-tile" href="galeri/gelismis-ayarlar-yatay.webp" data-caption="Gelişmiş ayarlar: yatay"><img src="galeri/gelismis-ayarlar-yatay-kucuk.webp" alt="Gelişmiş ayarlar başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Gelişmiş ayarlar: yatay</span></a>
-<a class="gallery-tile" href="galeri/push-menu-yatay.webp" data-caption="Push Menü: yatay"><img src="galeri/push-menu-yatay-kucuk.webp" alt="Push Menü başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Push Menü: yatay</span></a>
-<a class="gallery-tile" href="galeri/d-player-yatay.webp" data-caption="Retro D Player: yatay"><img src="galeri/d-player-yatay-kucuk.webp" alt="Retro D Player başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Retro D Player: yatay</span></a>
-<a class="gallery-tile" href="galeri/mp3-kesme-yatay.webp" data-caption="MP3 kesme: yatay"><img src="galeri/mp3-kesme-yatay-kucuk.webp" alt="MP3 kesme başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>MP3 kesme: yatay</span></a>
-<a class="gallery-tile" href="galeri/saat-galerisi-yatay.webp" data-caption="Saat galerisi: yatay"><img src="galeri/saat-galerisi-yatay-kucuk.webp" alt="Saat galerisi başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Saat galerisi: yatay</span></a>
-<a class="gallery-tile" href="galeri/ozel-dock-yatay.webp" data-caption="Özelleştirilebilir dock: yatay"><img src="galeri/ozel-dock-yatay-kucuk.webp" alt="Özelleştirilebilir dock başlıklı geniş Dizora görseli" width="480" height="270" loading="lazy" decoding="async"><span>Özelleştirilebilir dock: yatay</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/akilli-klasorler-yatay.webp" data-caption="Akıllı klasörler · alternatif" data-alt="Akıllı klasörler ve mor ana ekranın alternatif görünümü" data-crop="1279 160 381 807" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Akıllı klasörler ve mor ana ekranın alternatif görünümü" viewBox="1279 160 381 807"><svg x="1279" y="160" width="381" height="807" viewBox="1279 160 381 807" overflow="hidden"><image width="1920" height="1080" href="galeri/akilli-klasorler-yatay-kucuk.webp"/></svg></svg><span>Akıllı klasörler · alternatif</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/gelismis-ayarlar-yatay.webp" data-caption="Kişisel ana ekran · alternatif" data-alt="Analog saat ve kısayolların bulunduğu kişisel ana ekran" data-crop="1279 160 381 807" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Analog saat ve kısayolların bulunduğu kişisel ana ekran" viewBox="1279 160 381 807"><svg x="1279" y="160" width="381" height="807" viewBox="1279 160 381 807" overflow="hidden"><image width="1920" height="1080" href="galeri/gelismis-ayarlar-yatay-kucuk.webp"/></svg></svg><span>Kişisel ana ekran · alternatif</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/push-menu-yatay.webp" data-caption="Retro D Player · alternatif" data-alt="Yeşil D Player denetimleri ve çalma listesi" data-crop="1279 160 381 807" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Yeşil D Player denetimleri ve çalma listesi" viewBox="1279 160 381 807"><svg x="1279" y="160" width="381" height="807" viewBox="1279 160 381 807" overflow="hidden"><image width="1920" height="1080" href="galeri/push-menu-yatay-kucuk.webp"/></svg></svg><span>Retro D Player · alternatif</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/d-player-yatay.webp" data-caption="Saat galerisi · alternatif" data-alt="Önizlemeli analog ve dijital saat seçenekleri" data-crop="1279 160 381 807" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Önizlemeli analog ve dijital saat seçenekleri" viewBox="1279 160 381 807"><svg x="1279" y="160" width="381" height="807" viewBox="1279 160 381 807" overflow="hidden"><image width="1920" height="1080" href="galeri/d-player-yatay-kucuk.webp"/></svg></svg><span>Saat galerisi · alternatif</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/mp3-kesme-yatay.webp" data-caption="Gelişmiş ayarlar · alternatif" data-alt="Gizli uygulamalar ve güvenlik ayarlarını gösteren menü" data-crop="1279 160 381 807" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Gizli uygulamalar ve güvenlik ayarlarını gösteren menü" viewBox="1279 160 381 807"><svg x="1279" y="160" width="381" height="807" viewBox="1279 160 381 807" overflow="hidden"><image width="1920" height="1080" href="galeri/mp3-kesme-yatay-kucuk.webp"/></svg></svg><span>Gelişmiş ayarlar · alternatif</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/saat-galerisi-yatay.webp" data-caption="Pil göstergesi seçici · alternatif" data-alt="Birden çok pil göstergesini gösteren seçim ekranı" data-crop="1279 160 381 807" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Birden çok pil göstergesini gösteren seçim ekranı" viewBox="1279 160 381 807"><svg x="1279" y="160" width="381" height="807" viewBox="1279 160 381 807" overflow="hidden"><image width="1920" height="1080" href="galeri/saat-galerisi-yatay-kucuk.webp"/></svg></svg><span>Pil göstergesi seçici · alternatif</span></a>
+<a class="gallery-tile gallery-screen-tile" href="galeri/ozel-dock-yatay.webp" data-caption="Tema seçici · alternatif" data-alt="Mor, altın ve yeşil renkli tema kartları" data-crop="1279 160 381 807" data-size="1920 1080"><svg class="gallery-screen-thumb" role="img" aria-label="Mor, altın ve yeşil renkli tema kartları" viewBox="1279 160 381 807"><svg x="1279" y="160" width="381" height="807" viewBox="1279 160 381 807" overflow="hidden"><image width="1920" height="1080" href="galeri/ozel-dock-yatay-kucuk.webp"/></svg></svg><span>Tema seçici · alternatif</span></a>
 </div>
 <dialog id="gallery-viewer" aria-label="Dizora galeri görüntüleyici">
 <div class="gallery-bar"><p id="gallery-caption" aria-live="polite"></p><button id="gallery-close" type="button">Kapat</button></div>
+<div id="gallery-media">
 <img id="gallery-full" alt="">
+<svg id="gallery-detail-image" role="img" hidden><svg id="gallery-screen-clip" overflow="hidden"><image id="gallery-screen-full"/></svg></svg>
+</div>
 <div class="gallery-controls"><button id="gallery-prev" type="button">Önceki</button><button id="gallery-next" type="button">Sonraki</button></div>
 </dialog>
 </section>
@@ -81,5 +88,64 @@
 </section>
 </main>
 <footer class="wrap foot"><a class="brand" href="#baslangic"><img src="dizora.svg" alt="" width="30" height="30"> DIZORA</a><span>Android için kişiselleştirilebilir ana ekran</span></footer>
+<script>
+(() => {
+ const items = [...document.querySelectorAll('.gallery-tile')];
+ const panel = document.querySelector('#gallery-viewer');
+ if (!items.length || typeof panel?.showModal !== 'function') return;
+ const full = document.querySelector('#gallery-full');
+ const title = document.querySelector('#gallery-caption');
+ const screen=document.querySelector('#gallery-detail-image');
+ const screenImage=document.querySelector('#gallery-screen-full');
+ const media=document.querySelector('#gallery-media');
+ let index = 0, start = null, opener = null;
+ function select(n) {
+   index = (n + items.length) % items.length;
+   const a = items[index];
+   const cropped = Boolean(a.dataset.crop);
+   full.hidden = cropped;
+   screen.hidden = !cropped;
+   if(cropped) {
+     const [w,h]=a.dataset.size.split(' ');
+     screen.setAttribute('viewBox',a.dataset.crop);
+     const clip=document.querySelector('#gallery-screen-clip');
+     const [x,y,wCrop,hCrop]=a.dataset.crop.split(' ');
+     clip.setAttribute('x',x);clip.setAttribute('y',y);
+     clip.setAttribute('width',wCrop);clip.setAttribute('height',hCrop);
+     clip.setAttribute('viewBox',a.dataset.crop);
+     screen.setAttribute('aria-label',a.dataset.alt);
+     screenImage.setAttribute('width',w);
+     screenImage.setAttribute('height',h);
+     screenImage.setAttribute('href',a.href);
+   } else {
+     full.alt=a.querySelector('img').alt;
+     full.src=a.href;
+   }
+   title.textContent = a.dataset.caption + ' · ' + (index + 1) + ' / ' + items.length;
+ }
+ items.forEach((item, i) => item.addEventListener('click', (event) => {
+   if(event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+   event.preventDefault();opener = item;select(i);panel.showModal();
+ }));
+ document.querySelector('#gallery-next').addEventListener('click', () => select(index + 1));
+ document.querySelector('#gallery-prev').addEventListener('click', () => select(index - 1));
+ document.querySelector('#gallery-close').addEventListener('click', () => panel.close());
+ panel.addEventListener('close', () => {start = null;opener?.focus();});
+ panel.addEventListener('click', e => {if(e.target === panel) panel.close();});
+ panel.addEventListener('keydown', e => {
+   if(e.key === 'ArrowLeft' || e.key === 'ArrowRight'){
+     e.preventDefault();select(index + (e.key === 'ArrowLeft' ? -1 : 1));
+   }
+ });
+ media.addEventListener('touchstart', e => {
+   start = e.touches.length === 1 ? e.touches[0].clientX : null;
+ }, {passive:true});
+ media.addEventListener('touchend', e => {
+   if(start === null || !e.changedTouches.length) return;
+   const dx = e.changedTouches[0].clientX - start;start = null;
+   if(Math.abs(dx) >= 42) select(index + (dx < 0 ? 1 : -1));
+ }, {passive:true});
+})();
+</script>
 </body>
 </html>
